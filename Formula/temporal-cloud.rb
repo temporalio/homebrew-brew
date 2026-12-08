@@ -13,9 +13,9 @@ class TemporalCloud < Formula
   end
 
   bottle do
-    root_url "https://github.com/temporalio/homebrew-brew/releases/download/temporal-cloud-0.2.3"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:  "cb921944cceb8644746d98d04b99dd6d4593e243b5a4183483159daa5ad4a086"
-    sha256 cellar: :any,                 x86_64_linux: "78e640bb447c86f1effc934c7f1a274ef60736893d3afe5e3973d7b81b218c0f"
+    root_url "https://github.com/temporalio/homebrew-brew/releases/download/temporal-cloud-0.3.0"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:  "f9182d8aaec663ead3ac8e95dd84dc5b3d6f5ef8dd496557c887b4c34fb18f10"
+    sha256 cellar: :any,                 x86_64_linux: "3e4b97c99fe3de9587794b20177c3343d874394811cdfb5a112134587a43c224"
   end
 
   depends_on "go" => :build
