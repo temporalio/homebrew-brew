@@ -2,8 +2,8 @@ class TemporalCloud < Formula
   desc "Cloud plugin for the Temporal CLI (Pre-release)"
   homepage "https://github.com/temporalio/cloud-cli"
 
-  url "https://github.com/temporalio/cloud-cli/archive/refs/tags/v0.2.3.tar.gz"
-  sha256 "39ef1cf6cd6a83d915a31558ff5a41949f582ee430735c29f99667159708c943"
+  url "https://github.com/temporalio/cloud-cli/archive/refs/tags/v0.3.0.tar.gz"
+  sha256 "d99128299cfee91456fd55385a151dde1f2e89832046678d56c5c7c8af78c54f"
   license "MIT"
   head "https://github.com/temporalio/cloud-cli.git", branch: "main"
 
