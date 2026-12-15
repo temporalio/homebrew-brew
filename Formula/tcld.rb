@@ -9,8 +9,9 @@ class Tcld < Formula
 
   bottle do
     root_url "https://github.com/temporalio/homebrew-brew/releases/download/tcld-0.56.0"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:  "61ff147fd0dcb6a572783dd8b5fb41ed51119bc8d67a06e1dc4dfe273929cf8f"
-    sha256 cellar: :any,                 x86_64_linux: "ce8c96614279827b5e41d0d71bf0b7bcac133acb5148f074562ae5a15aa76c19"
+    rebuild 2
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:  "8b64722070d3aeb6155e3c9f17df9340478e71d63faa6ea496814d2171b2bd8a"
+    sha256 cellar: :any,                 x86_64_linux: "c3dc81e373a56db6c51528bc574dbc513b27b43f43743baeb782e637ae9dc98f"
   end
 
   depends_on "go" => :build
